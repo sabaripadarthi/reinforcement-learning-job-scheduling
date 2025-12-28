@@ -1,0 +1,822 @@
+﻿  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('\nHeuristic schedulers for job scheduling baseline comparison.\n')
+              4 STORE_NAME               0 (__doc__)
+
+  5           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (numpy)
+             12 STORE_NAME               2 (np)
+
+  6          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               3 (('List', 'Tuple', 'Optional'))
+             18 IMPORT_NAME              3 (typing)
+             20 IMPORT_FROM              4 (List)
+             22 STORE_NAME               4 (List)
+             24 IMPORT_FROM              5 (Tuple)
+             26 STORE_NAME               5 (Tuple)
+             28 IMPORT_FROM              6 (Optional)
+             30 STORE_NAME               6 (Optional)
+             32 POP_TOP
+
+  7          34 LOAD_CONST               1 (0)
+             36 LOAD_CONST               4 (('JobSchedulingEnv',))
+             38 IMPORT_NAME              7 (job_scheduling_env)
+             40 IMPORT_FROM              8 (JobSchedulingEnv)
+             42 STORE_NAME               8 (JobSchedulingEnv)
+             44 POP_TOP
+
+ 10          46 PUSH_NULL
+             48 LOAD_BUILD_CLASS
+             50 LOAD_CONST               5 (<code object HeuristicScheduler at 0x0000019B0B716230, file "D:\just\project ai\heuristic_schedulers.py", line 10>)
+             52 MAKE_FUNCTION            0
+             54 LOAD_CONST               6 ('HeuristicScheduler')
+             56 PRECALL                  2
+             60 CALL                     2
+             70 STORE_NAME               9 (HeuristicScheduler)
+
+ 42          72 PUSH_NULL
+             74 LOAD_BUILD_CLASS
+             76 LOAD_CONST               7 (<code object FIFOScheduler at 0x0000019B0B721E30, file "D:\just\project ai\heuristic_schedulers.py", line 42>)
+             78 MAKE_FUNCTION            0
+             80 LOAD_CONST               8 ('FIFOScheduler')
+             82 LOAD_NAME                9 (HeuristicScheduler)
+             84 PRECALL                  3
+             88 CALL                     3
+             98 STORE_NAME              10 (FIFOScheduler)
+
+ 66         100 PUSH_NULL
+            102 LOAD_BUILD_CLASS
+            104 LOAD_CONST               9 (<code object ShortestJobFirstScheduler at 0x0000019B0B7225B0, file "D:\just\project ai\heuristic_schedulers.py", line 66>)
+            106 MAKE_FUNCTION            0
+            108 LOAD_CONST              10 ('ShortestJobFirstScheduler')
+            110 LOAD_NAME                9 (HeuristicScheduler)
+            112 PRECALL                  3
+            116 CALL                     3
+            126 STORE_NAME              11 (ShortestJobFirstScheduler)
+
+ 93         128 PUSH_NULL
+            130 LOAD_BUILD_CLASS
+            132 LOAD_CONST              11 (<code object LongestJobFirstScheduler at 0x0000019B0B722F10, file "D:\just\project ai\heuristic_schedulers.py", line 93>)
+            134 MAKE_FUNCTION            0
+            136 LOAD_CONST              12 ('LongestJobFirstScheduler')
+            138 LOAD_NAME                9 (HeuristicScheduler)
+            140 PRECALL                  3
+            144 CALL                     3
+            154 STORE_NAME              12 (LongestJobFirstScheduler)
+
+120         156 PUSH_NULL
+            158 LOAD_BUILD_CLASS
+            160 LOAD_CONST              13 (<code object RoundRobinScheduler at 0x0000019B0B717550, file "D:\just\project ai\heuristic_schedulers.py", line 120>)
+            162 MAKE_FUNCTION            0
+            164 LOAD_CONST              14 ('RoundRobinScheduler')
+            166 LOAD_NAME                9 (HeuristicScheduler)
+            168 PRECALL                  3
+            172 CALL                     3
+            182 STORE_NAME              13 (RoundRobinScheduler)
+
+146         184 PUSH_NULL
+            186 LOAD_BUILD_CLASS
+            188 LOAD_CONST              15 (<code object RandomScheduler at 0x0000019B0B7223D0, file "D:\just\project ai\heuristic_schedulers.py", line 146>)
+            190 MAKE_FUNCTION            0
+            192 LOAD_CONST              16 ('RandomScheduler')
+            194 LOAD_NAME                9 (HeuristicScheduler)
+            196 PRECALL                  3
+            200 CALL                     3
+            210 STORE_NAME              14 (RandomScheduler)
+            212 LOAD_CONST               2 (None)
+            214 RETURN_VALUE
+
+Disassembly of <code object HeuristicScheduler at 0x0000019B0B716230, file "D:\just\project ai\heuristic_schedulers.py", line 10>:
+ 10           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('HeuristicScheduler')
+              8 STORE_NAME               2 (__qualname__)
+
+ 11          10 LOAD_CONST               1 ('Base class for heuristic schedulers.')
+             12 STORE_NAME               3 (__doc__)
+
+ 13          14 LOAD_CONST               2 ('env')
+             16 LOAD_NAME                4 (JobSchedulingEnv)
+             18 BUILD_TUPLE              2
+             20 LOAD_CONST               3 (<code object __init__ at 0x0000019B0B7993B0, file "D:\just\project ai\heuristic_schedulers.py", line 13>)
+             22 MAKE_FUNCTION            4 (annotations)
+             24 STORE_NAME               5 (__init__)
+
+ 16          26 LOAD_CONST               4 ('observation')
+             28 LOAD_NAME                6 (np)
+             30 LOAD_ATTR                7 (ndarray)
+             40 LOAD_CONST               5 ('return')
+             42 LOAD_NAME                6 (np)
+             44 LOAD_ATTR                7 (ndarray)
+             54 BUILD_TUPLE              4
+             56 LOAD_CONST               6 (<code object select_action at 0x0000019B0B799F10, file "D:\just\project ai\heuristic_schedulers.py", line 16>)
+             58 MAKE_FUNCTION            4 (annotations)
+             60 STORE_NAME               8 (select_action)
+
+ 20          62 LOAD_CONST               5 ('return')
+             64 LOAD_NAME                9 (dict)
+             66 BUILD_TUPLE              2
+             68 LOAD_CONST               7 (<code object run_episode at 0x0000019B0B99C9E0, file "D:\just\project ai\heuristic_schedulers.py", line 20>)
+             70 MAKE_FUNCTION            4 (annotations)
+             72 STORE_NAME              10 (run_episode)
+             74 LOAD_CONST               8 (None)
+             76 RETURN_VALUE
+
+Disassembly of <code object __init__ at 0x0000019B0B7993B0, file "D:\just\project ai\heuristic_schedulers.py", line 13>:
+ 13           0 RESUME                   0
+
+ 14           2 LOAD_FAST                1 (env)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (env)
+             16 LOAD_CONST               0 (None)
+             18 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0B799F10, file "D:\just\project ai\heuristic_schedulers.py", line 16>:
+ 16           0 RESUME                   0
+
+ 18           2 LOAD_GLOBAL              0 (NotImplementedError)
+             14 RAISE_VARARGS            1
+
+Disassembly of <code object run_episode at 0x0000019B0B99C9E0, file "D:\just\project ai\heuristic_schedulers.py", line 20>:
+ 20           0 RESUME                   0
+
+ 22           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (env)
+             14 LOAD_METHOD              1 (reset)
+             36 PRECALL                  0
+             40 CALL                     0
+             50 STORE_FAST               1 (obs)
+
+ 23          52 LOAD_CONST               1 (False)
+             54 STORE_FAST               2 (done)
+
+ 24          56 LOAD_CONST               2 (0)
+             58 STORE_FAST               3 (total_reward)
+
+ 25          60 LOAD_CONST               2 (0)
+             62 STORE_FAST               4 (steps)
+
+ 27          64 LOAD_FAST                2 (done)
+             66 POP_JUMP_FORWARD_IF_TRUE    64 (to 196)
+
+ 28     >>   68 LOAD_FAST                0 (self)
+             70 LOAD_METHOD              2 (select_action)
+             92 LOAD_FAST                1 (obs)
+             94 PRECALL                  1
+             98 CALL                     1
+            108 STORE_FAST               5 (action)
+
+ 29         110 LOAD_FAST                0 (self)
+            112 LOAD_ATTR                0 (env)
+            122 LOAD_METHOD              3 (step)
+            144 LOAD_FAST                5 (action)
+            146 PRECALL                  1
+            150 CALL                     1
+            160 UNPACK_SEQUENCE          4
+            164 STORE_FAST               1 (obs)
+            166 STORE_FAST               6 (reward)
+            168 STORE_FAST               2 (done)
+            170 STORE_FAST               7 (info)
+
+ 30         172 LOAD_FAST                3 (total_reward)
+            174 LOAD_FAST                6 (reward)
+            176 BINARY_OP               13 (+=)
+            180 STORE_FAST               3 (total_reward)
+
+ 31         182 LOAD_FAST                4 (steps)
+            184 LOAD_CONST               3 (1)
+            186 BINARY_OP               13 (+=)
+            190 STORE_FAST               4 (steps)
+
+ 27         192 LOAD_FAST                2 (done)
+            194 POP_JUMP_BACKWARD_IF_FALSE    64 (to 68)
+
+ 33     >>  196 LOAD_FAST                0 (self)
+            198 LOAD_ATTR                0 (env)
+            208 LOAD_METHOD              4 (get_makespan)
+            230 PRECALL                  0
+            234 CALL                     0
+            244 STORE_FAST               8 (makespan)
+
+ 35         246 LOAD_FAST                8 (makespan)
+
+ 36         248 LOAD_FAST                3 (total_reward)
+
+ 37         250 LOAD_FAST                4 (steps)
+
+ 38         252 LOAD_GLOBAL             11 (NULL + len)
+            264 LOAD_FAST                0 (self)
+            266 LOAD_ATTR                0 (env)
+            276 LOAD_ATTR                6 (completed_jobs)
+            286 PRECALL                  1
+            290 CALL                     1
+
+ 34         300 LOAD_CONST               4 (('makespan', 'total_reward', 'steps', 'completed_jobs'))
+            302 BUILD_CONST_KEY_MAP      4
+            304 RETURN_VALUE
+
+Disassembly of <code object FIFOScheduler at 0x0000019B0B721E30, file "D:\just\project ai\heuristic_schedulers.py", line 42>:
+ 42           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('FIFOScheduler')
+              8 STORE_NAME               2 (__qualname__)
+
+ 43          10 LOAD_CONST               1 ('First-In-First-Out scheduler: assign jobs in order they arrive.')
+             12 STORE_NAME               3 (__doc__)
+
+ 45          14 LOAD_CONST               2 ('observation')
+             16 LOAD_NAME                4 (np)
+             18 LOAD_ATTR                5 (ndarray)
+             28 LOAD_CONST               3 ('return')
+             30 LOAD_NAME                4 (np)
+             32 LOAD_ATTR                5 (ndarray)
+             42 BUILD_TUPLE              4
+             44 LOAD_CONST               4 (<code object select_action at 0x0000019B0B9B8940, file "D:\just\project ai\heuristic_schedulers.py", line 45>)
+             46 MAKE_FUNCTION            4 (annotations)
+             48 STORE_NAME               6 (select_action)
+             50 LOAD_CONST               5 (None)
+             52 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0B9B8940, file "D:\just\project ai\heuristic_schedulers.py", line 45>:
+ 45           0 RESUME                   0
+
+ 48           2 LOAD_CONST               1 (None)
+              4 STORE_FAST               2 (available_machine)
+
+ 49           6 LOAD_GLOBAL              1 (NULL + enumerate)
+             18 LOAD_FAST                0 (self)
+             20 LOAD_ATTR                1 (env)
+             30 LOAD_ATTR                2 (machines)
+             40 PRECALL                  1
+             44 CALL                     1
+             54 GET_ITER
+        >>   56 FOR_ITER                11 (to 80)
+             58 UNPACK_SEQUENCE          2
+             62 STORE_FAST               3 (i)
+             64 STORE_FAST               4 (machine)
+
+ 50          66 LOAD_FAST                4 (machine)
+             68 POP_JUMP_FORWARD_IF_NOT_NONE     4 (to 78)
+
+ 51          70 LOAD_FAST                3 (i)
+             72 STORE_FAST               2 (available_machine)
+
+ 52          74 POP_TOP
+             76 JUMP_FORWARD             1 (to 80)
+
+ 50     >>   78 JUMP_BACKWARD           12 (to 56)
+
+ 55     >>   80 LOAD_FAST                2 (available_machine)
+             82 POP_JUMP_FORWARD_IF_NOT_NONE    22 (to 128)
+
+ 56          84 LOAD_GLOBAL              7 (NULL + np)
+             96 LOAD_ATTR                4 (array)
+            106 LOAD_CONST               2 (0)
+            108 LOAD_CONST               2 (0)
+            110 BUILD_LIST               2
+            112 PRECALL                  1
+            116 CALL                     1
+            126 RETURN_VALUE
+
+ 59     >>  128 LOAD_GLOBAL             11 (NULL + len)
+            140 LOAD_FAST                0 (self)
+            142 LOAD_ATTR                1 (env)
+            152 LOAD_ATTR                6 (job_queue)
+            162 PRECALL                  1
+            166 CALL                     1
+            176 LOAD_CONST               2 (0)
+            178 COMPARE_OP               4 (>)
+            184 POP_JUMP_FORWARD_IF_FALSE    24 (to 234)
+
+ 60         186 LOAD_CONST               3 (1)
+            188 STORE_FAST               5 (job_idx)
+
+ 61         190 LOAD_GLOBAL              7 (NULL + np)
+            202 LOAD_ATTR                4 (array)
+            212 LOAD_FAST                5 (job_idx)
+            214 LOAD_FAST                2 (available_machine)
+            216 BUILD_LIST               2
+            218 PRECALL                  1
+            222 CALL                     1
+            232 RETURN_VALUE
+
+ 63     >>  234 LOAD_GLOBAL              7 (NULL + np)
+            246 LOAD_ATTR                4 (array)
+            256 LOAD_CONST               2 (0)
+            258 LOAD_CONST               2 (0)
+            260 BUILD_LIST               2
+            262 PRECALL                  1
+            266 CALL                     1
+            276 RETURN_VALUE
+
+Disassembly of <code object ShortestJobFirstScheduler at 0x0000019B0B7225B0, file "D:\just\project ai\heuristic_schedulers.py", line 66>:
+ 66           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('ShortestJobFirstScheduler')
+              8 STORE_NAME               2 (__qualname__)
+
+ 67          10 LOAD_CONST               1 ('Shortest Job First scheduler: always assign shortest available job.')
+             12 STORE_NAME               3 (__doc__)
+
+ 69          14 LOAD_CONST               2 ('observation')
+             16 LOAD_NAME                4 (np)
+             18 LOAD_ATTR                5 (ndarray)
+             28 LOAD_CONST               3 ('return')
+             30 LOAD_NAME                4 (np)
+             32 LOAD_ATTR                5 (ndarray)
+             42 BUILD_TUPLE              4
+             44 LOAD_CONST               4 (<code object select_action at 0x0000019B0BB9B910, file "D:\just\project ai\heuristic_schedulers.py", line 69>)
+             46 MAKE_FUNCTION            4 (annotations)
+             48 STORE_NAME               6 (select_action)
+             50 LOAD_CONST               5 (None)
+             52 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0BB9B910, file "D:\just\project ai\heuristic_schedulers.py", line 69>:
+ 69           0 RESUME                   0
+
+ 72           2 LOAD_CONST               1 (None)
+              4 STORE_FAST               2 (available_machine)
+
+ 73           6 LOAD_GLOBAL              1 (NULL + enumerate)
+             18 LOAD_FAST                0 (self)
+             20 LOAD_ATTR                1 (env)
+             30 LOAD_ATTR                2 (machines)
+             40 PRECALL                  1
+             44 CALL                     1
+             54 GET_ITER
+        >>   56 FOR_ITER                11 (to 80)
+             58 UNPACK_SEQUENCE          2
+             62 STORE_FAST               3 (i)
+             64 STORE_FAST               4 (machine)
+
+ 74          66 LOAD_FAST                4 (machine)
+             68 POP_JUMP_FORWARD_IF_NOT_NONE     4 (to 78)
+
+ 75          70 LOAD_FAST                3 (i)
+             72 STORE_FAST               2 (available_machine)
+
+ 76          74 POP_TOP
+             76 JUMP_FORWARD             1 (to 80)
+
+ 74     >>   78 JUMP_BACKWARD           12 (to 56)
+
+ 78     >>   80 LOAD_FAST                2 (available_machine)
+             82 POP_JUMP_FORWARD_IF_NONE    29 (to 142)
+             84 LOAD_GLOBAL              7 (NULL + len)
+             96 LOAD_FAST                0 (self)
+             98 LOAD_ATTR                1 (env)
+            108 LOAD_ATTR                4 (job_queue)
+            118 PRECALL                  1
+            122 CALL                     1
+            132 LOAD_CONST               2 (0)
+            134 COMPARE_OP               2 (==)
+            140 POP_JUMP_FORWARD_IF_FALSE    22 (to 186)
+
+ 79     >>  142 LOAD_GLOBAL             11 (NULL + np)
+            154 LOAD_ATTR                6 (array)
+            164 LOAD_CONST               2 (0)
+            166 LOAD_CONST               2 (0)
+            168 BUILD_LIST               2
+            170 PRECALL                  1
+            174 CALL                     1
+            184 RETURN_VALUE
+
+ 82     >>  186 LOAD_CONST               2 (0)
+            188 STORE_FAST               5 (shortest_idx)
+
+ 83         190 LOAD_FAST                0 (self)
+            192 LOAD_ATTR                1 (env)
+            202 LOAD_ATTR                4 (job_queue)
+            212 LOAD_CONST               2 (0)
+            214 BINARY_SUBSCR
+            224 LOAD_CONST               3 (1)
+            226 BINARY_SUBSCR
+            236 STORE_FAST               6 (shortest_time)
+
+ 85         238 LOAD_GLOBAL              1 (NULL + enumerate)
+            250 LOAD_FAST                0 (self)
+            252 LOAD_ATTR                1 (env)
+            262 LOAD_ATTR                4 (job_queue)
+            272 PRECALL                  1
+            276 CALL                     1
+            286 GET_ITER
+        >>  288 FOR_ITER                18 (to 326)
+            290 UNPACK_SEQUENCE          2
+            294 STORE_FAST               7 (idx)
+            296 UNPACK_SEQUENCE          2
+            300 STORE_FAST               8 (job_id)
+            302 STORE_FAST               9 (proc_time)
+
+ 86         304 LOAD_FAST                9 (proc_time)
+            306 LOAD_FAST                6 (shortest_time)
+            308 COMPARE_OP               0 (<)
+            314 POP_JUMP_FORWARD_IF_FALSE     4 (to 324)
+
+ 87         316 LOAD_FAST                9 (proc_time)
+            318 STORE_FAST               6 (shortest_time)
+
+ 88         320 LOAD_FAST                7 (idx)
+            322 STORE_FAST               5 (shortest_idx)
+        >>  324 JUMP_BACKWARD           19 (to 288)
+
+ 90     >>  326 LOAD_GLOBAL             11 (NULL + np)
+            338 LOAD_ATTR                6 (array)
+            348 LOAD_FAST                5 (shortest_idx)
+            350 LOAD_CONST               3 (1)
+            352 BINARY_OP                0 (+)
+            356 LOAD_FAST                2 (available_machine)
+            358 BUILD_LIST               2
+            360 PRECALL                  1
+            364 CALL                     1
+            374 RETURN_VALUE
+
+Disassembly of <code object LongestJobFirstScheduler at 0x0000019B0B722F10, file "D:\just\project ai\heuristic_schedulers.py", line 93>:
+ 93           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('LongestJobFirstScheduler')
+              8 STORE_NAME               2 (__qualname__)
+
+ 94          10 LOAD_CONST               1 ('Longest Job First scheduler: always assign longest available job.')
+             12 STORE_NAME               3 (__doc__)
+
+ 96          14 LOAD_CONST               2 ('observation')
+             16 LOAD_NAME                4 (np)
+             18 LOAD_ATTR                5 (ndarray)
+             28 LOAD_CONST               3 ('return')
+             30 LOAD_NAME                4 (np)
+             32 LOAD_ATTR                5 (ndarray)
+             42 BUILD_TUPLE              4
+             44 LOAD_CONST               4 (<code object select_action at 0x0000019B0BBAF490, file "D:\just\project ai\heuristic_schedulers.py", line 96>)
+             46 MAKE_FUNCTION            4 (annotations)
+             48 STORE_NAME               6 (select_action)
+             50 LOAD_CONST               5 (None)
+             52 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0BBAF490, file "D:\just\project ai\heuristic_schedulers.py", line 96>:
+ 96           0 RESUME                   0
+
+ 99           2 LOAD_CONST               1 (None)
+              4 STORE_FAST               2 (available_machine)
+
+100           6 LOAD_GLOBAL              1 (NULL + enumerate)
+             18 LOAD_FAST                0 (self)
+             20 LOAD_ATTR                1 (env)
+             30 LOAD_ATTR                2 (machines)
+             40 PRECALL                  1
+             44 CALL                     1
+             54 GET_ITER
+        >>   56 FOR_ITER                11 (to 80)
+             58 UNPACK_SEQUENCE          2
+             62 STORE_FAST               3 (i)
+             64 STORE_FAST               4 (machine)
+
+101          66 LOAD_FAST                4 (machine)
+             68 POP_JUMP_FORWARD_IF_NOT_NONE     4 (to 78)
+
+102          70 LOAD_FAST                3 (i)
+             72 STORE_FAST               2 (available_machine)
+
+103          74 POP_TOP
+             76 JUMP_FORWARD             1 (to 80)
+
+101     >>   78 JUMP_BACKWARD           12 (to 56)
+
+105     >>   80 LOAD_FAST                2 (available_machine)
+             82 POP_JUMP_FORWARD_IF_NONE    29 (to 142)
+             84 LOAD_GLOBAL              7 (NULL + len)
+             96 LOAD_FAST                0 (self)
+             98 LOAD_ATTR                1 (env)
+            108 LOAD_ATTR                4 (job_queue)
+            118 PRECALL                  1
+            122 CALL                     1
+            132 LOAD_CONST               2 (0)
+            134 COMPARE_OP               2 (==)
+            140 POP_JUMP_FORWARD_IF_FALSE    22 (to 186)
+
+106     >>  142 LOAD_GLOBAL             11 (NULL + np)
+            154 LOAD_ATTR                6 (array)
+            164 LOAD_CONST               2 (0)
+            166 LOAD_CONST               2 (0)
+            168 BUILD_LIST               2
+            170 PRECALL                  1
+            174 CALL                     1
+            184 RETURN_VALUE
+
+109     >>  186 LOAD_CONST               2 (0)
+            188 STORE_FAST               5 (longest_idx)
+
+110         190 LOAD_FAST                0 (self)
+            192 LOAD_ATTR                1 (env)
+            202 LOAD_ATTR                4 (job_queue)
+            212 LOAD_CONST               2 (0)
+            214 BINARY_SUBSCR
+            224 LOAD_CONST               3 (1)
+            226 BINARY_SUBSCR
+            236 STORE_FAST               6 (longest_time)
+
+112         238 LOAD_GLOBAL              1 (NULL + enumerate)
+            250 LOAD_FAST                0 (self)
+            252 LOAD_ATTR                1 (env)
+            262 LOAD_ATTR                4 (job_queue)
+            272 PRECALL                  1
+            276 CALL                     1
+            286 GET_ITER
+        >>  288 FOR_ITER                18 (to 326)
+            290 UNPACK_SEQUENCE          2
+            294 STORE_FAST               7 (idx)
+            296 UNPACK_SEQUENCE          2
+            300 STORE_FAST               8 (job_id)
+            302 STORE_FAST               9 (proc_time)
+
+113         304 LOAD_FAST                9 (proc_time)
+            306 LOAD_FAST                6 (longest_time)
+            308 COMPARE_OP               4 (>)
+            314 POP_JUMP_FORWARD_IF_FALSE     4 (to 324)
+
+114         316 LOAD_FAST                9 (proc_time)
+            318 STORE_FAST               6 (longest_time)
+
+115         320 LOAD_FAST                7 (idx)
+            322 STORE_FAST               5 (longest_idx)
+        >>  324 JUMP_BACKWARD           19 (to 288)
+
+117     >>  326 LOAD_GLOBAL             11 (NULL + np)
+            338 LOAD_ATTR                6 (array)
+            348 LOAD_FAST                5 (longest_idx)
+            350 LOAD_CONST               3 (1)
+            352 BINARY_OP                0 (+)
+            356 LOAD_FAST                2 (available_machine)
+            358 BUILD_LIST               2
+            360 PRECALL                  1
+            364 CALL                     1
+            374 RETURN_VALUE
+
+Disassembly of <code object RoundRobinScheduler at 0x0000019B0B717550, file "D:\just\project ai\heuristic_schedulers.py", line 120>:
+              0 MAKE_CELL                0 (__class__)
+
+120           2 RESUME                   0
+              4 LOAD_NAME                0 (__name__)
+              6 STORE_NAME               1 (__module__)
+              8 LOAD_CONST               0 ('RoundRobinScheduler')
+             10 STORE_NAME               2 (__qualname__)
+
+121          12 LOAD_CONST               1 ('Round-robin scheduler: distribute jobs evenly across machines.')
+             14 STORE_NAME               3 (__doc__)
+
+123          16 LOAD_CONST               2 ('env')
+             18 LOAD_NAME                4 (JobSchedulingEnv)
+             20 BUILD_TUPLE              2
+             22 LOAD_CLOSURE             0 (__class__)
+             24 BUILD_TUPLE              1
+             26 LOAD_CONST               3 (<code object __init__ at 0x0000019B0B717440, file "D:\just\project ai\heuristic_schedulers.py", line 123>)
+             28 MAKE_FUNCTION           12 (annotations, closure)
+             30 STORE_NAME               5 (__init__)
+
+127          32 LOAD_CONST               4 ('observation')
+             34 LOAD_NAME                6 (np)
+             36 LOAD_ATTR                7 (ndarray)
+             46 LOAD_CONST               5 ('return')
+             48 LOAD_NAME                6 (np)
+             50 LOAD_ATTR                7 (ndarray)
+             60 BUILD_TUPLE              4
+             62 LOAD_CONST               6 (<code object select_action at 0x0000019B0BBADE30, file "D:\just\project ai\heuristic_schedulers.py", line 127>)
+             64 MAKE_FUNCTION            4 (annotations)
+             66 STORE_NAME               8 (select_action)
+             68 LOAD_CLOSURE             0 (__class__)
+             70 COPY                     1
+             72 STORE_NAME               9 (__classcell__)
+             74 RETURN_VALUE
+
+Disassembly of <code object __init__ at 0x0000019B0B717440, file "D:\just\project ai\heuristic_schedulers.py", line 123>:
+              0 COPY_FREE_VARS           1
+
+123           2 RESUME                   0
+
+124           4 LOAD_GLOBAL              1 (NULL + super)
+             16 PRECALL                  0
+             20 CALL                     0
+             30 LOAD_METHOD              1 (__init__)
+             52 LOAD_FAST                1 (env)
+             54 PRECALL                  1
+             58 CALL                     1
+             68 POP_TOP
+
+125          70 LOAD_CONST               1 (0)
+             72 LOAD_FAST                0 (self)
+             74 STORE_ATTR               2 (machine_counter)
+             84 LOAD_CONST               0 (None)
+             86 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0BBADE30, file "D:\just\project ai\heuristic_schedulers.py", line 127>:
+127           0 RESUME                   0
+
+129           2 LOAD_GLOBAL              1 (NULL + len)
+             14 LOAD_FAST                0 (self)
+             16 LOAD_ATTR                1 (env)
+             26 LOAD_ATTR                2 (job_queue)
+             36 PRECALL                  1
+             40 CALL                     1
+             50 LOAD_CONST               1 (0)
+             52 COMPARE_OP               2 (==)
+             58 POP_JUMP_FORWARD_IF_FALSE    22 (to 104)
+
+130          60 LOAD_GLOBAL              7 (NULL + np)
+             72 LOAD_ATTR                4 (array)
+             82 LOAD_CONST               1 (0)
+             84 LOAD_CONST               1 (0)
+             86 BUILD_LIST               2
+             88 PRECALL                  1
+             92 CALL                     1
+            102 RETURN_VALUE
+
+133     >>  104 LOAD_GLOBAL             11 (NULL + range)
+            116 LOAD_FAST                0 (self)
+            118 LOAD_ATTR                1 (env)
+            128 LOAD_ATTR                6 (num_machines)
+            138 PRECALL                  1
+            142 CALL                     1
+            152 GET_ITER
+        >>  154 FOR_ITER               114 (to 384)
+            156 STORE_FAST               2 (_)
+
+134         158 LOAD_FAST                0 (self)
+            160 LOAD_ATTR                1 (env)
+            170 LOAD_ATTR                7 (machines)
+            180 LOAD_FAST                0 (self)
+            182 LOAD_ATTR                8 (machine_counter)
+            192 BINARY_SUBSCR
+            202 POP_JUMP_FORWARD_IF_NOT_NONE    61 (to 326)
+
+136         204 LOAD_CONST               3 (1)
+            206 STORE_FAST               3 (job_idx)
+
+137         208 LOAD_FAST                0 (self)
+            210 LOAD_ATTR                8 (machine_counter)
+            220 STORE_FAST               4 (machine_idx)
+
+138         222 LOAD_FAST                0 (self)
+            224 LOAD_ATTR                8 (machine_counter)
+            234 LOAD_CONST               3 (1)
+            236 BINARY_OP                0 (+)
+            240 LOAD_FAST                0 (self)
+            242 LOAD_ATTR                1 (env)
+            252 LOAD_ATTR                6 (num_machines)
+            262 BINARY_OP                6 (%)
+            266 LOAD_FAST                0 (self)
+            268 STORE_ATTR               8 (machine_counter)
+
+139         278 LOAD_GLOBAL              7 (NULL + np)
+            290 LOAD_ATTR                4 (array)
+            300 LOAD_FAST                3 (job_idx)
+            302 LOAD_FAST                4 (machine_idx)
+            304 BUILD_LIST               2
+            306 PRECALL                  1
+            310 CALL                     1
+            320 SWAP                     2
+            322 POP_TOP
+            324 RETURN_VALUE
+
+141     >>  326 LOAD_FAST                0 (self)
+            328 LOAD_ATTR                8 (machine_counter)
+            338 LOAD_CONST               3 (1)
+            340 BINARY_OP                0 (+)
+            344 LOAD_FAST                0 (self)
+            346 LOAD_ATTR                1 (env)
+            356 LOAD_ATTR                6 (num_machines)
+            366 BINARY_OP                6 (%)
+            370 LOAD_FAST                0 (self)
+            372 STORE_ATTR               8 (machine_counter)
+            382 JUMP_BACKWARD          115 (to 154)
+
+143     >>  384 LOAD_GLOBAL              7 (NULL + np)
+            396 LOAD_ATTR                4 (array)
+            406 LOAD_CONST               1 (0)
+            408 LOAD_CONST               1 (0)
+            410 BUILD_LIST               2
+            412 PRECALL                  1
+            416 CALL                     1
+            426 RETURN_VALUE
+
+Disassembly of <code object RandomScheduler at 0x0000019B0B7223D0, file "D:\just\project ai\heuristic_schedulers.py", line 146>:
+146           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('RandomScheduler')
+              8 STORE_NAME               2 (__qualname__)
+
+147          10 LOAD_CONST               1 ('Random scheduler: randomly assign jobs to machines.')
+             12 STORE_NAME               3 (__doc__)
+
+149          14 LOAD_CONST               2 ('observation')
+             16 LOAD_NAME                4 (np)
+             18 LOAD_ATTR                5 (ndarray)
+             28 LOAD_CONST               3 ('return')
+             30 LOAD_NAME                4 (np)
+             32 LOAD_ATTR                5 (ndarray)
+             42 BUILD_TUPLE              4
+             44 LOAD_CONST               4 (<code object select_action at 0x0000019B0BB93FE0, file "D:\just\project ai\heuristic_schedulers.py", line 149>)
+             46 MAKE_FUNCTION            4 (annotations)
+             48 STORE_NAME               6 (select_action)
+             50 LOAD_CONST               5 (None)
+             52 RETURN_VALUE
+
+Disassembly of <code object select_action at 0x0000019B0BB93FE0, file "D:\just\project ai\heuristic_schedulers.py", line 149>:
+149           0 RESUME                   0
+
+152           2 LOAD_CONST               1 (<code object <listcomp> at 0x0000019B0B981610, file "D:\just\project ai\heuristic_schedulers.py", line 152>)
+              4 MAKE_FUNCTION            0
+
+153           6 LOAD_GLOBAL              1 (NULL + enumerate)
+             18 LOAD_FAST                0 (self)
+             20 LOAD_ATTR                1 (env)
+             30 LOAD_ATTR                2 (machines)
+             40 PRECALL                  1
+             44 CALL                     1
+
+152          54 GET_ITER
+             56 PRECALL                  0
+             60 CALL                     0
+             70 STORE_FAST               2 (available_machines)
+
+157          72 LOAD_GLOBAL              7 (NULL + len)
+             84 LOAD_FAST                2 (available_machines)
+             86 PRECALL                  1
+             90 CALL                     1
+            100 LOAD_CONST               2 (0)
+            102 COMPARE_OP               2 (==)
+            108 POP_JUMP_FORWARD_IF_TRUE    29 (to 168)
+            110 LOAD_GLOBAL              7 (NULL + len)
+            122 LOAD_FAST                0 (self)
+            124 LOAD_ATTR                1 (env)
+            134 LOAD_ATTR                4 (job_queue)
+            144 PRECALL                  1
+            148 CALL                     1
+            158 LOAD_CONST               2 (0)
+            160 COMPARE_OP               2 (==)
+            166 POP_JUMP_FORWARD_IF_FALSE    22 (to 212)
+
+158     >>  168 LOAD_GLOBAL             11 (NULL + np)
+            180 LOAD_ATTR                6 (array)
+            190 LOAD_CONST               2 (0)
+            192 LOAD_CONST               2 (0)
+            194 BUILD_LIST               2
+            196 PRECALL                  1
+            200 CALL                     1
+            210 RETURN_VALUE
+
+161     >>  212 LOAD_GLOBAL             10 (np)
+            224 LOAD_ATTR                7 (random)
+            234 LOAD_METHOD              8 (randint)
+            256 LOAD_CONST               3 (1)
+            258 LOAD_GLOBAL              7 (NULL + len)
+            270 LOAD_FAST                0 (self)
+            272 LOAD_ATTR                1 (env)
+            282 LOAD_ATTR                4 (job_queue)
+            292 PRECALL                  1
+            296 CALL                     1
+            306 LOAD_CONST               3 (1)
+            308 BINARY_OP                0 (+)
+            312 PRECALL                  2
+            316 CALL                     2
+            326 STORE_FAST               3 (job_idx)
+
+162         328 LOAD_GLOBAL             10 (np)
+            340 LOAD_ATTR                7 (random)
+            350 LOAD_METHOD              9 (choice)
+            372 LOAD_FAST                2 (available_machines)
+            374 PRECALL                  1
+            378 CALL                     1
+            388 STORE_FAST               4 (machine_idx)
+
+164         390 LOAD_GLOBAL             11 (NULL + np)
+            402 LOAD_ATTR                6 (array)
+            412 LOAD_FAST                3 (job_idx)
+            414 LOAD_FAST                4 (machine_idx)
+            416 BUILD_LIST               2
+            418 PRECALL                  1
+            422 CALL                     1
+            432 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x0000019B0B981610, file "D:\just\project ai\heuristic_schedulers.py", line 152>:
+152           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                 9 (to 26)
+
+153           8 UNPACK_SEQUENCE          2
+             12 STORE_FAST               1 (i)
+             14 STORE_FAST               2 (machine)
+
+154          16 LOAD_FAST                2 (machine)
+             18 POP_JUMP_BACKWARD_IF_NOT_NONE     7 (to 6)
+
+153          20 LOAD_FAST                1 (i)
+
+154          22 LIST_APPEND              2
+             24 JUMP_BACKWARD           10 (to 6)
+        >>   26 RETURN_VALUE

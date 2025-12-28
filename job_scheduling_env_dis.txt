@@ -1,0 +1,900 @@
+﻿  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('\nJob Scheduling Environment for Reinforcement Learning\nSimulates a job queue and compute resources for scheduling optimization.\n')
+              4 STORE_NAME               0 (__doc__)
+
+  6           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (gymnasium)
+             12 STORE_NAME               2 (gym)
+
+  7          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               3 (('spaces',))
+             18 IMPORT_NAME              1 (gymnasium)
+             20 IMPORT_FROM              3 (spaces)
+             22 STORE_NAME               3 (spaces)
+             24 POP_TOP
+
+  8          26 LOAD_CONST               1 (0)
+             28 LOAD_CONST               2 (None)
+             30 IMPORT_NAME              4 (numpy)
+             32 STORE_NAME               5 (np)
+
+  9          34 LOAD_CONST               1 (0)
+             36 LOAD_CONST               4 (('List', 'Tuple', 'Dict', 'Optional'))
+             38 IMPORT_NAME              6 (typing)
+             40 IMPORT_FROM              7 (List)
+             42 STORE_NAME               7 (List)
+             44 IMPORT_FROM              8 (Tuple)
+             46 STORE_NAME               8 (Tuple)
+             48 IMPORT_FROM              9 (Dict)
+             50 STORE_NAME               9 (Dict)
+             52 IMPORT_FROM             10 (Optional)
+             54 STORE_NAME              10 (Optional)
+             56 POP_TOP
+
+ 12          58 PUSH_NULL
+             60 LOAD_BUILD_CLASS
+             62 LOAD_CONST               5 (<code object JobSchedulingEnv at 0x000002BF9A3084B0, file "D:\just\project ai\job_scheduling_env.py", line 12>)
+             64 MAKE_FUNCTION            0
+             66 LOAD_CONST               6 ('JobSchedulingEnv')
+             68 LOAD_NAME                2 (gym)
+             70 LOAD_ATTR               11 (Env)
+             80 PRECALL                  3
+             84 CALL                     3
+             94 STORE_NAME              12 (JobSchedulingEnv)
+             96 LOAD_CONST               2 (None)
+             98 RETURN_VALUE
+
+Disassembly of <code object JobSchedulingEnv at 0x000002BF9A3084B0, file "D:\just\project ai\job_scheduling_env.py", line 12>:
+              0 MAKE_CELL                0 (__class__)
+
+ 12           2 RESUME                   0
+              4 LOAD_NAME                0 (__name__)
+              6 STORE_NAME               1 (__module__)
+              8 LOAD_CONST               0 ('JobSchedulingEnv')
+             10 STORE_NAME               2 (__qualname__)
+
+ 13          12 LOAD_CONST               1 ('\n    Environment for job scheduling optimization.\n    \n    The environment simulates:\n    - A queue of jobs with different processing times\n    - Multiple compute resources (machines)\n    - Goal: Minimize makespan (total time to complete all jobs)\n    ')
+             14 STORE_NAME               3 (__doc__)
+
+ 22          16 LOAD_CONST               2 ('render.modes')
+             18 LOAD_CONST               3 ('human')
+             20 BUILD_LIST               1
+             22 BUILD_MAP                1
+             24 STORE_NAME               4 (metadata)
+
+ 24          26 NOP
+
+ 25          28 NOP
+
+ 24          30 LOAD_CONST              23 ((3, 20, 100, None))
+             32 LOAD_CONST               8 ('num_machines')
+             34 LOAD_NAME                5 (int)
+             36 LOAD_CONST               9 ('max_jobs')
+             38 LOAD_NAME                5 (int)
+             40 LOAD_CONST              10 ('max_job_time')
+
+ 25          42 LOAD_NAME                5 (int)
+
+ 24          44 LOAD_CONST              11 ('seed')
+
+ 25          46 LOAD_NAME                6 (Optional)
+             48 LOAD_NAME                5 (int)
+             50 BINARY_SUBSCR
+
+ 24          60 BUILD_TUPLE              8
+             62 LOAD_CLOSURE             0 (__class__)
+             64 BUILD_TUPLE              1
+             66 LOAD_CONST              12 (<code object __init__ at 0x000002BF9A51E3C0, file "D:\just\project ai\job_scheduling_env.py", line 24>)
+             68 MAKE_FUNCTION           13 (defaults, annotations, closure)
+             70 STORE_NAME               7 (__init__)
+
+ 71          72 LOAD_CONST              24 ((None,))
+             74 LOAD_CONST              11 ('seed')
+             76 LOAD_NAME                6 (Optional)
+             78 LOAD_NAME                5 (int)
+             80 BINARY_SUBSCR
+             90 BUILD_TUPLE              2
+             92 LOAD_CONST              13 (<code object seed at 0x000002BF9A051830, file "D:\just\project ai\job_scheduling_env.py", line 71>)
+             94 MAKE_FUNCTION            5 (defaults, annotations)
+             96 STORE_NAME               8 (seed)
+
+ 76          98 LOAD_CONST              14 (<code object reset at 0x000002BF9A328940, file "D:\just\project ai\job_scheduling_env.py", line 76>)
+            100 MAKE_FUNCTION            0
+            102 STORE_NAME               9 (reset)
+
+ 93         104 LOAD_CONST              15 ('return')
+            106 LOAD_NAME               10 (np)
+            108 LOAD_ATTR               11 (ndarray)
+            118 BUILD_TUPLE              2
+            120 LOAD_CONST              16 (<code object _get_observation at 0x000002BF9A4FD890, file "D:\just\project ai\job_scheduling_env.py", line 93>)
+            122 MAKE_FUNCTION            4 (annotations)
+            124 STORE_NAME              12 (_get_observation)
+
+126         126 LOAD_CONST              17 (<code object _step_machines at 0x000002BF9A308330, file "D:\just\project ai\job_scheduling_env.py", line 126>)
+            128 MAKE_FUNCTION            0
+            130 STORE_NAME              13 (_step_machines)
+
+141         132 LOAD_CONST              18 (<code object _add_new_jobs at 0x000002BF9A049830, file "D:\just\project ai\job_scheduling_env.py", line 141>)
+            134 MAKE_FUNCTION            0
+            136 STORE_NAME              14 (_add_new_jobs)
+
+149         138 LOAD_CONST              19 ('action')
+            140 LOAD_NAME               10 (np)
+            142 LOAD_ATTR               11 (ndarray)
+            152 BUILD_TUPLE              2
+            154 LOAD_CONST              20 (<code object step at 0x000002BF9A4F3BD0, file "D:\just\project ai\job_scheduling_env.py", line 149>)
+            156 MAKE_FUNCTION            4 (annotations)
+            158 STORE_NAME              15 (step)
+
+211         160 LOAD_CONST              25 (('human',))
+            162 LOAD_CONST              21 (<code object render at 0x000002BF9A0B4730, file "D:\just\project ai\job_scheduling_env.py", line 211>)
+            164 MAKE_FUNCTION            1 (defaults)
+            166 STORE_NAME              16 (render)
+
+220         168 LOAD_CONST              15 ('return')
+            170 LOAD_NAME               17 (float)
+            172 BUILD_TUPLE              2
+            174 LOAD_CONST              22 (<code object get_makespan at 0x000002BF9A0FCF50, file "D:\just\project ai\job_scheduling_env.py", line 220>)
+            176 MAKE_FUNCTION            4 (annotations)
+            178 STORE_NAME              18 (get_makespan)
+            180 LOAD_CLOSURE             0 (__class__)
+            182 COPY                     1
+            184 STORE_NAME              19 (__classcell__)
+            186 RETURN_VALUE
+
+Disassembly of <code object __init__ at 0x000002BF9A51E3C0, file "D:\just\project ai\job_scheduling_env.py", line 24>:
+              0 COPY_FREE_VARS           1
+
+ 24           2 RESUME                   0
+
+ 35           4 LOAD_GLOBAL              1 (NULL + super)
+             16 LOAD_GLOBAL              2 (JobSchedulingEnv)
+             28 LOAD_FAST                0 (self)
+             30 PRECALL                  2
+             34 CALL                     2
+             44 LOAD_METHOD              2 (__init__)
+             66 PRECALL                  0
+             70 CALL                     0
+             80 POP_TOP
+
+ 37          82 LOAD_FAST                1 (num_machines)
+             84 LOAD_FAST                0 (self)
+             86 STORE_ATTR               3 (num_machines)
+
+ 38          96 LOAD_FAST                2 (max_jobs)
+             98 LOAD_FAST                0 (self)
+            100 STORE_ATTR               4 (max_jobs)
+
+ 39         110 LOAD_FAST                3 (max_job_time)
+            112 LOAD_FAST                0 (self)
+            114 STORE_ATTR               5 (max_job_time)
+
+ 42         124 BUILD_LIST               0
+            126 LOAD_FAST                0 (self)
+            128 STORE_ATTR               6 (job_queue)
+
+ 44         138 LOAD_CONST               1 (None)
+            140 BUILD_LIST               1
+            142 LOAD_FAST                1 (num_machines)
+            144 BINARY_OP                5 (*)
+            148 LOAD_FAST                0 (self)
+            150 STORE_ATTR               7 (machines)
+
+ 46         160 BUILD_LIST               0
+            162 LOAD_FAST                0 (self)
+            164 STORE_ATTR               8 (completed_jobs)
+
+ 48         174 LOAD_CONST               2 (0)
+            176 LOAD_FAST                0 (self)
+            178 STORE_ATTR               9 (current_time)
+
+ 50         188 LOAD_CONST               2 (0)
+            190 LOAD_FAST                0 (self)
+            192 STORE_ATTR              10 (job_counter)
+
+ 55         202 LOAD_GLOBAL             23 (NULL + spaces)
+            214 LOAD_ATTR               12 (MultiDiscrete)
+            224 LOAD_FAST                2 (max_jobs)
+            226 LOAD_CONST               3 (1)
+            228 BINARY_OP                0 (+)
+            232 LOAD_FAST                1 (num_machines)
+            234 BUILD_LIST               2
+            236 PRECALL                  1
+            240 CALL                     1
+            250 LOAD_FAST                0 (self)
+            252 STORE_ATTR              13 (action_space)
+
+ 62         262 LOAD_FAST                2 (max_jobs)
+            264 LOAD_CONST               4 (2)
+            266 BINARY_OP                5 (*)
+            270 LOAD_FAST                1 (num_machines)
+            272 LOAD_CONST               4 (2)
+            274 BINARY_OP                5 (*)
+            278 BINARY_OP                0 (+)
+            282 LOAD_CONST               3 (1)
+            284 BINARY_OP                0 (+)
+            288 STORE_FAST               5 (obs_size)
+
+ 63         290 LOAD_GLOBAL             23 (NULL + spaces)
+            302 LOAD_ATTR               14 (Box)
+
+ 64         312 LOAD_CONST               2 (0)
+            314 LOAD_GLOBAL             31 (NULL + max)
+            326 LOAD_FAST                3 (max_job_time)
+            328 LOAD_FAST                2 (max_jobs)
+            330 PRECALL                  2
+            334 CALL                     2
+
+ 65         344 LOAD_FAST                5 (obs_size)
+            346 BUILD_TUPLE              1
+            348 LOAD_GLOBAL             32 (np)
+            360 LOAD_ATTR               17 (float32)
+
+ 63         370 KW_NAMES                 5
+            372 PRECALL                  4
+            376 CALL                     4
+            386 LOAD_FAST                0 (self)
+            388 STORE_ATTR              18 (observation_space)
+
+ 68         398 LOAD_FAST                0 (self)
+            400 LOAD_METHOD             19 (seed)
+            422 LOAD_FAST                4 (seed)
+            424 PRECALL                  1
+            428 CALL                     1
+            438 POP_TOP
+
+ 69         440 LOAD_FAST                0 (self)
+            442 LOAD_METHOD             20 (reset)
+            464 PRECALL                  0
+            468 CALL                     0
+            478 POP_TOP
+            480 LOAD_CONST               1 (None)
+            482 RETURN_VALUE
+
+Disassembly of <code object seed at 0x000002BF9A051830, file "D:\just\project ai\job_scheduling_env.py", line 71>:
+ 71           0 RESUME                   0
+
+ 73           2 LOAD_GLOBAL              0 (np)
+             14 LOAD_ATTR                1 (random)
+             24 LOAD_METHOD              2 (seed)
+             46 LOAD_FAST                1 (seed)
+             48 PRECALL                  1
+             52 CALL                     1
+             62 POP_TOP
+
+ 74          64 LOAD_FAST                1 (seed)
+             66 BUILD_LIST               1
+             68 RETURN_VALUE
+
+Disassembly of <code object reset at 0x000002BF9A328940, file "D:\just\project ai\job_scheduling_env.py", line 76>:
+              0 MAKE_CELL                0 (self)
+
+ 76           2 RESUME                   0
+
+ 79           4 LOAD_GLOBAL              0 (np)
+             16 LOAD_ATTR                1 (random)
+             26 LOAD_METHOD              2 (randint)
+             48 LOAD_CONST               1 (5)
+             50 LOAD_DEREF               0 (self)
+             52 LOAD_ATTR                3 (max_jobs)
+             62 LOAD_CONST               2 (2)
+             64 BINARY_OP                2 (//)
+             68 LOAD_CONST               3 (1)
+             70 BINARY_OP                0 (+)
+             74 PRECALL                  2
+             78 CALL                     2
+             88 STORE_FAST               1 (num_initial_jobs)
+
+ 80          90 LOAD_CLOSURE             0 (self)
+             92 BUILD_TUPLE              1
+             94 LOAD_CONST               4 (<code object <listcomp> at 0x000002BF9A089590, file "D:\just\project ai\job_scheduling_env.py", line 80>)
+             96 MAKE_FUNCTION            8 (closure)
+
+ 82          98 LOAD_GLOBAL              9 (NULL + range)
+            110 LOAD_FAST                1 (num_initial_jobs)
+            112 PRECALL                  1
+            116 CALL                     1
+
+ 80         126 GET_ITER
+            128 PRECALL                  0
+            132 CALL                     0
+            142 LOAD_DEREF               0 (self)
+            144 STORE_ATTR               5 (job_queue)
+
+ 84         154 LOAD_FAST                1 (num_initial_jobs)
+            156 LOAD_DEREF               0 (self)
+            158 STORE_ATTR               6 (job_counter)
+
+ 87         168 LOAD_CONST               5 (None)
+            170 BUILD_LIST               1
+            172 LOAD_DEREF               0 (self)
+            174 LOAD_ATTR                7 (num_machines)
+            184 BINARY_OP                5 (*)
+            188 LOAD_DEREF               0 (self)
+            190 STORE_ATTR               8 (machines)
+
+ 88         200 BUILD_LIST               0
+            202 LOAD_DEREF               0 (self)
+            204 STORE_ATTR               9 (completed_jobs)
+
+ 89         214 LOAD_CONST               6 (0)
+            216 LOAD_DEREF               0 (self)
+            218 STORE_ATTR              10 (current_time)
+
+ 91         228 LOAD_DEREF               0 (self)
+            230 LOAD_METHOD             11 (_get_observation)
+            252 PRECALL                  0
+            256 CALL                     0
+            266 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x000002BF9A089590, file "D:\just\project ai\job_scheduling_env.py", line 80>:
+              0 COPY_FREE_VARS           1
+
+ 80           2 RESUME                   0
+              4 BUILD_LIST               0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                44 (to 98)
+
+ 82          10 STORE_FAST               1 (i)
+
+ 81          12 LOAD_FAST                1 (i)
+             14 LOAD_GLOBAL              0 (np)
+             26 LOAD_ATTR                1 (random)
+             36 LOAD_METHOD              2 (randint)
+             58 LOAD_CONST               0 (1)
+             60 LOAD_DEREF               2 (self)
+             62 LOAD_ATTR                3 (max_job_time)
+             72 LOAD_CONST               0 (1)
+             74 BINARY_OP                0 (+)
+             78 PRECALL                  2
+             82 CALL                     2
+             92 BUILD_TUPLE              2
+
+ 80          94 LIST_APPEND              2
+             96 JUMP_BACKWARD           45 (to 8)
+        >>   98 RETURN_VALUE
+
+Disassembly of <code object _get_observation at 0x000002BF9A4FD890, file "D:\just\project ai\job_scheduling_env.py", line 93>:
+ 93           0 RESUME                   0
+
+103           2 BUILD_LIST               0
+              4 STORE_FAST               1 (obs)
+
+106           6 LOAD_GLOBAL              1 (NULL + range)
+             18 LOAD_FAST                0 (self)
+             20 LOAD_ATTR                1 (max_jobs)
+             30 PRECALL                  1
+             34 CALL                     1
+             44 GET_ITER
+        >>   46 FOR_ITER                89 (to 226)
+             48 STORE_FAST               2 (i)
+
+107          50 LOAD_FAST                2 (i)
+             52 LOAD_GLOBAL              5 (NULL + len)
+             64 LOAD_FAST                0 (self)
+             66 LOAD_ATTR                3 (job_queue)
+             76 PRECALL                  1
+             80 CALL                     1
+             90 COMPARE_OP               0 (<)
+             96 POP_JUMP_FORWARD_IF_FALSE    40 (to 178)
+
+108          98 LOAD_FAST                0 (self)
+            100 LOAD_ATTR                3 (job_queue)
+            110 LOAD_FAST                2 (i)
+            112 BINARY_SUBSCR
+            122 UNPACK_SEQUENCE          2
+            126 STORE_FAST               3 (job_id)
+            128 STORE_FAST               4 (proc_time)
+
+109         130 LOAD_FAST                1 (obs)
+            132 LOAD_METHOD              4 (extend)
+            154 LOAD_FAST                3 (job_id)
+            156 LOAD_FAST                4 (proc_time)
+            158 BUILD_LIST               2
+            160 PRECALL                  1
+            164 CALL                     1
+            174 POP_TOP
+            176 JUMP_BACKWARD           66 (to 46)
+
+111     >>  178 LOAD_FAST                1 (obs)
+            180 LOAD_METHOD              4 (extend)
+            202 LOAD_CONST               1 (0)
+            204 LOAD_CONST               1 (0)
+            206 BUILD_LIST               2
+            208 PRECALL                  1
+            212 CALL                     1
+            222 POP_TOP
+            224 JUMP_BACKWARD           90 (to 46)
+
+114     >>  226 LOAD_FAST                0 (self)
+            228 LOAD_ATTR                5 (machines)
+            238 GET_ITER
+        >>  240 FOR_ITER                56 (to 354)
+            242 STORE_FAST               5 (machine)
+
+115         244 LOAD_FAST                5 (machine)
+            246 POP_JUMP_FORWARD_IF_NOT_NONE    24 (to 296)
+
+116         248 LOAD_FAST                1 (obs)
+            250 LOAD_METHOD              4 (extend)
+            272 LOAD_CONST               1 (0)
+            274 LOAD_CONST               1 (0)
+            276 BUILD_LIST               2
+            278 PRECALL                  1
+            282 CALL                     1
+            292 POP_TOP
+            294 JUMP_BACKWARD           28 (to 240)
+
+118     >>  296 LOAD_FAST                5 (machine)
+            298 UNPACK_SEQUENCE          2
+            302 STORE_FAST               3 (job_id)
+            304 STORE_FAST               6 (remaining_time)
+
+119         306 LOAD_FAST                1 (obs)
+            308 LOAD_METHOD              4 (extend)
+            330 LOAD_FAST                3 (job_id)
+            332 LOAD_FAST                6 (remaining_time)
+            334 BUILD_LIST               2
+            336 PRECALL                  1
+            340 CALL                     1
+            350 POP_TOP
+            352 JUMP_BACKWARD           57 (to 240)
+
+122     >>  354 LOAD_FAST                1 (obs)
+            356 LOAD_METHOD              6 (append)
+            378 LOAD_FAST                0 (self)
+            380 LOAD_ATTR                7 (current_time)
+            390 PRECALL                  1
+            394 CALL                     1
+            404 POP_TOP
+
+124         406 LOAD_GLOBAL             17 (NULL + np)
+            418 LOAD_ATTR                9 (array)
+            428 LOAD_FAST                1 (obs)
+            430 LOAD_GLOBAL             16 (np)
+            442 LOAD_ATTR               10 (float32)
+            452 KW_NAMES                 3
+            454 PRECALL                  2
+            458 CALL                     2
+            468 RETURN_VALUE
+
+Disassembly of <code object _step_machines at 0x000002BF9A308330, file "D:\just\project ai\job_scheduling_env.py", line 126>:
+126           0 RESUME                   0
+
+128           2 LOAD_GLOBAL              1 (NULL + enumerate)
+             14 LOAD_FAST                0 (self)
+             16 LOAD_ATTR                1 (machines)
+             26 PRECALL                  1
+             30 CALL                     1
+             40 GET_ITER
+        >>   42 FOR_ITER                72 (to 188)
+             44 UNPACK_SEQUENCE          2
+             48 STORE_FAST               1 (i)
+             50 STORE_FAST               2 (machine)
+
+129          52 LOAD_FAST                2 (machine)
+             54 POP_JUMP_FORWARD_IF_NONE    65 (to 186)
+
+130          56 LOAD_FAST                2 (machine)
+             58 UNPACK_SEQUENCE          2
+             62 STORE_FAST               3 (job_id)
+             64 STORE_FAST               4 (remaining_time)
+
+131          66 LOAD_FAST                4 (remaining_time)
+             68 LOAD_CONST               2 (1)
+             70 BINARY_OP               23 (-=)
+             74 STORE_FAST               4 (remaining_time)
+
+133          76 LOAD_FAST                4 (remaining_time)
+             78 LOAD_CONST               3 (0)
+             80 COMPARE_OP               1 (<=)
+             86 POP_JUMP_FORWARD_IF_FALSE    37 (to 162)
+
+135          88 LOAD_FAST                0 (self)
+             90 LOAD_ATTR                2 (completed_jobs)
+            100 LOAD_METHOD              3 (append)
+            122 LOAD_FAST                3 (job_id)
+            124 PRECALL                  1
+            128 CALL                     1
+            138 POP_TOP
+
+136         140 LOAD_CONST               1 (None)
+            142 LOAD_FAST                0 (self)
+            144 LOAD_ATTR                1 (machines)
+            154 LOAD_FAST                1 (i)
+            156 STORE_SUBSCR
+            160 JUMP_BACKWARD           60 (to 42)
+
+139     >>  162 LOAD_FAST                3 (job_id)
+            164 LOAD_FAST                4 (remaining_time)
+            166 BUILD_TUPLE              2
+            168 LOAD_FAST                0 (self)
+            170 LOAD_ATTR                1 (machines)
+            180 LOAD_FAST                1 (i)
+            182 STORE_SUBSCR
+        >>  186 JUMP_BACKWARD           73 (to 42)
+
+128     >>  188 LOAD_CONST               1 (None)
+            190 RETURN_VALUE
+
+Disassembly of <code object _add_new_jobs at 0x000002BF9A049830, file "D:\just\project ai\job_scheduling_env.py", line 141>:
+141           0 RESUME                   0
+
+144           2 LOAD_GLOBAL              0 (np)
+             14 LOAD_ATTR                1 (random)
+             24 LOAD_METHOD              1 (random)
+             46 PRECALL                  0
+             50 CALL                     0
+             60 LOAD_CONST               1 (0.3)
+             62 COMPARE_OP               0 (<)
+             68 POP_JUMP_FORWARD_IF_FALSE   120 (to 310)
+             70 LOAD_GLOBAL              5 (NULL + len)
+             82 LOAD_FAST                0 (self)
+             84 LOAD_ATTR                3 (job_queue)
+             94 PRECALL                  1
+             98 CALL                     1
+            108 LOAD_FAST                0 (self)
+            110 LOAD_ATTR                4 (max_jobs)
+            120 COMPARE_OP               0 (<)
+            126 POP_JUMP_FORWARD_IF_FALSE    93 (to 314)
+
+145         128 LOAD_GLOBAL              0 (np)
+            140 LOAD_ATTR                1 (random)
+            150 LOAD_METHOD              5 (randint)
+            172 LOAD_CONST               2 (1)
+            174 LOAD_FAST                0 (self)
+            176 LOAD_ATTR                6 (max_job_time)
+            186 LOAD_CONST               2 (1)
+            188 BINARY_OP                0 (+)
+            192 PRECALL                  2
+            196 CALL                     2
+            206 STORE_FAST               1 (processing_time)
+
+146         208 LOAD_FAST                0 (self)
+            210 LOAD_ATTR                3 (job_queue)
+            220 LOAD_METHOD              7 (append)
+            242 LOAD_FAST                0 (self)
+            244 LOAD_ATTR                8 (job_counter)
+            254 LOAD_FAST                1 (processing_time)
+            256 BUILD_TUPLE              2
+            258 PRECALL                  1
+            262 CALL                     1
+            272 POP_TOP
+
+147         274 LOAD_FAST                0 (self)
+            276 COPY                     1
+            278 LOAD_ATTR                8 (job_counter)
+            288 LOAD_CONST               2 (1)
+            290 BINARY_OP               13 (+=)
+            294 SWAP                     2
+            296 STORE_ATTR               8 (job_counter)
+            306 LOAD_CONST               3 (None)
+            308 RETURN_VALUE
+
+144     >>  310 LOAD_CONST               3 (None)
+            312 RETURN_VALUE
+        >>  314 LOAD_CONST               3 (None)
+            316 RETURN_VALUE
+
+Disassembly of <code object step at 0x000002BF9A4F3BD0, file "D:\just\project ai\job_scheduling_env.py", line 149>:
+149           0 RESUME                   0
+
+161           2 LOAD_FAST                1 (action)
+              4 LOAD_CONST               1 (0)
+              6 BINARY_SUBSCR
+             16 LOAD_FAST                1 (action)
+             18 LOAD_CONST               2 (1)
+             20 BINARY_SUBSCR
+             30 STORE_FAST               3 (machine_idx)
+             32 STORE_FAST               2 (job_idx)
+
+164          34 LOAD_CONST               3 (0.0)
+             36 STORE_FAST               4 (reward)
+
+165          38 BUILD_MAP                0
+             40 STORE_FAST               5 (info)
+
+168          42 LOAD_FAST                2 (job_idx)
+             44 LOAD_CONST               1 (0)
+             46 COMPARE_OP               4 (>)
+             52 POP_JUMP_FORWARD_IF_FALSE   113 (to 280)
+             54 LOAD_FAST                2 (job_idx)
+             56 LOAD_GLOBAL              1 (NULL + len)
+             68 LOAD_FAST                0 (self)
+             70 LOAD_ATTR                1 (job_queue)
+             80 PRECALL                  1
+             84 CALL                     1
+             94 COMPARE_OP               1 (<=)
+            100 POP_JUMP_FORWARD_IF_FALSE    89 (to 280)
+
+169         102 LOAD_FAST                2 (job_idx)
+            104 LOAD_CONST               2 (1)
+            106 BINARY_OP               10 (-)
+            110 STORE_FAST               6 (job_idx_adjusted)
+
+170         112 LOAD_CONST               1 (0)
+            114 LOAD_FAST                3 (machine_idx)
+            116 SWAP                     2
+            118 COPY                     2
+            120 COMPARE_OP               1 (<=)
+            126 POP_JUMP_FORWARD_IF_FALSE    11 (to 150)
+            128 LOAD_FAST                0 (self)
+            130 LOAD_ATTR                2 (num_machines)
+            140 COMPARE_OP               0 (<)
+            146 POP_JUMP_FORWARD_IF_FALSE    63 (to 274)
+            148 JUMP_FORWARD             2 (to 154)
+        >>  150 POP_TOP
+            152 JUMP_FORWARD            60 (to 274)
+
+172     >>  154 LOAD_FAST                0 (self)
+            156 LOAD_ATTR                3 (machines)
+            166 LOAD_FAST                3 (machine_idx)
+            168 BINARY_SUBSCR
+            178 POP_JUMP_FORWARD_IF_NOT_NONE    44 (to 268)
+
+174         180 LOAD_FAST                0 (self)
+            182 LOAD_ATTR                1 (job_queue)
+            192 LOAD_METHOD              4 (pop)
+            214 LOAD_FAST                6 (job_idx_adjusted)
+            216 PRECALL                  1
+            220 CALL                     1
+            230 UNPACK_SEQUENCE          2
+            234 STORE_FAST               7 (job_id)
+            236 STORE_FAST               8 (processing_time)
+
+175         238 LOAD_FAST                7 (job_id)
+            240 LOAD_FAST                8 (processing_time)
+            242 BUILD_TUPLE              2
+            244 LOAD_FAST                0 (self)
+            246 LOAD_ATTR                3 (machines)
+            256 LOAD_FAST                3 (machine_idx)
+            258 STORE_SUBSCR
+
+176         262 LOAD_CONST               5 (0.1)
+            264 STORE_FAST               4 (reward)
+            266 JUMP_FORWARD            14 (to 296)
+
+178     >>  268 LOAD_CONST               6 (-0.1)
+            270 STORE_FAST               4 (reward)
+            272 JUMP_FORWARD            11 (to 296)
+
+180     >>  274 LOAD_CONST               6 (-0.1)
+            276 STORE_FAST               4 (reward)
+            278 JUMP_FORWARD             8 (to 296)
+
+181     >>  280 LOAD_FAST                2 (job_idx)
+            282 LOAD_CONST               1 (0)
+            284 COMPARE_OP               4 (>)
+            290 POP_JUMP_FORWARD_IF_FALSE     2 (to 296)
+
+182         292 LOAD_CONST               6 (-0.1)
+            294 STORE_FAST               4 (reward)
+
+185     >>  296 LOAD_FAST                0 (self)
+            298 COPY                     1
+            300 LOAD_ATTR                5 (current_time)
+            310 LOAD_CONST               2 (1)
+            312 BINARY_OP               13 (+=)
+            316 SWAP                     2
+            318 STORE_ATTR               5 (current_time)
+
+186         328 LOAD_FAST                0 (self)
+            330 LOAD_METHOD              6 (_step_machines)
+            352 PRECALL                  0
+            356 CALL                     0
+            366 POP_TOP
+
+189         368 LOAD_FAST                0 (self)
+            370 LOAD_METHOD              7 (_add_new_jobs)
+            392 PRECALL                  0
+            396 CALL                     0
+            406 POP_TOP
+
+192         408 LOAD_GLOBAL              1 (NULL + len)
+            420 LOAD_FAST                0 (self)
+            422 LOAD_ATTR                1 (job_queue)
+            432 PRECALL                  1
+            436 CALL                     1
+            446 LOAD_CONST               1 (0)
+            448 COMPARE_OP               2 (==)
+            454 JUMP_IF_FALSE_OR_POP    29 (to 514)
+
+193         456 LOAD_GLOBAL             17 (NULL + all)
+            468 LOAD_CONST               7 (<code object <genexpr> at 0x000002BF9A2F1610, file "D:\just\project ai\job_scheduling_env.py", line 193>)
+            470 MAKE_FUNCTION            0
+            472 LOAD_FAST                0 (self)
+            474 LOAD_ATTR                3 (machines)
+            484 GET_ITER
+            486 PRECALL                  0
+            490 CALL                     0
+            500 PRECALL                  1
+            504 CALL                     1
+
+192     >>  514 STORE_FAST               9 (done)
+
+197         516 LOAD_GLOBAL              1 (NULL + len)
+            528 LOAD_FAST                0 (self)
+            530 LOAD_ATTR                9 (completed_jobs)
+            540 PRECALL                  1
+            544 CALL                     1
+            554 LOAD_CONST               8 (0.01)
+            556 BINARY_OP                5 (*)
+            560 STORE_FAST              10 (progress_reward)
+
+198         562 LOAD_CONST               9 (-0.001)
+            564 STORE_FAST              11 (time_penalty)
+
+200         566 LOAD_FAST                4 (reward)
+            568 LOAD_FAST               10 (progress_reward)
+            570 BINARY_OP                0 (+)
+            574 LOAD_FAST               11 (time_penalty)
+            576 BINARY_OP                0 (+)
+            580 STORE_FAST              12 (total_reward)
+
+203         582 LOAD_GLOBAL              1 (NULL + len)
+            594 LOAD_FAST                0 (self)
+            596 LOAD_ATTR                9 (completed_jobs)
+            606 PRECALL                  1
+            610 CALL                     1
+
+204         620 LOAD_GLOBAL              1 (NULL + len)
+            632 LOAD_FAST                0 (self)
+            634 LOAD_ATTR                1 (job_queue)
+            644 PRECALL                  1
+            648 CALL                     1
+
+205         658 LOAD_FAST                0 (self)
+            660 LOAD_ATTR                5 (current_time)
+
+206         670 LOAD_FAST                9 (done)
+            672 POP_JUMP_FORWARD_IF_FALSE     7 (to 688)
+            674 LOAD_FAST                0 (self)
+            676 LOAD_ATTR                5 (current_time)
+            686 JUMP_FORWARD             1 (to 690)
+        >>  688 LOAD_CONST               4 (None)
+
+202     >>  690 LOAD_CONST              10 (('completed_jobs', 'queue_length', 'current_time', 'makespan'))
+            692 BUILD_CONST_KEY_MAP      4
+            694 STORE_FAST               5 (info)
+
+209         696 LOAD_FAST                0 (self)
+            698 LOAD_METHOD             10 (_get_observation)
+            720 PRECALL                  0
+            724 CALL                     0
+            734 LOAD_FAST               12 (total_reward)
+            736 LOAD_FAST                9 (done)
+            738 LOAD_FAST                5 (info)
+            740 BUILD_TUPLE              4
+            742 RETURN_VALUE
+
+Disassembly of <code object <genexpr> at 0x000002BF9A2F1610, file "D:\just\project ai\job_scheduling_env.py", line 193>:
+193           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                 8 (to 26)
+             10 STORE_FAST               1 (m)
+             12 LOAD_FAST                1 (m)
+             14 LOAD_CONST               0 (None)
+             16 IS_OP                    0
+             18 YIELD_VALUE
+             20 RESUME                   1
+             22 POP_TOP
+             24 JUMP_BACKWARD            9 (to 8)
+        >>   26 LOAD_CONST               0 (None)
+             28 RETURN_VALUE
+
+Disassembly of <code object render at 0x000002BF9A0B4730, file "D:\just\project ai\job_scheduling_env.py", line 211>:
+211           0 RESUME                   0
+
+213           2 LOAD_FAST                1 (mode)
+              4 LOAD_CONST               1 ('human')
+              6 COMPARE_OP               2 (==)
+             12 POP_JUMP_FORWARD_IF_FALSE   123 (to 260)
+
+214          14 LOAD_GLOBAL              1 (NULL + print)
+             26 LOAD_CONST               2 ('\nTime: ')
+             28 LOAD_FAST                0 (self)
+             30 LOAD_ATTR                1 (current_time)
+             40 FORMAT_VALUE             0
+             42 BUILD_STRING             2
+             44 PRECALL                  1
+             48 CALL                     1
+             58 POP_TOP
+
+215          60 LOAD_GLOBAL              1 (NULL + print)
+             72 LOAD_CONST               3 ('Job Queue: ')
+             74 LOAD_FAST                0 (self)
+             76 LOAD_ATTR                2 (job_queue)
+             86 FORMAT_VALUE             0
+             88 BUILD_STRING             2
+             90 PRECALL                  1
+             94 CALL                     1
+            104 POP_TOP
+
+216         106 LOAD_GLOBAL              1 (NULL + print)
+            118 LOAD_CONST               4 ('Machines: ')
+            120 LOAD_FAST                0 (self)
+            122 LOAD_ATTR                3 (machines)
+            132 FORMAT_VALUE             0
+            134 BUILD_STRING             2
+            136 PRECALL                  1
+            140 CALL                     1
+            150 POP_TOP
+
+217         152 LOAD_GLOBAL              1 (NULL + print)
+            164 LOAD_CONST               5 ('Completed: ')
+            166 LOAD_GLOBAL              9 (NULL + len)
+            178 LOAD_FAST                0 (self)
+            180 LOAD_ATTR                5 (completed_jobs)
+            190 PRECALL                  1
+            194 CALL                     1
+            204 FORMAT_VALUE             0
+            206 LOAD_CONST               6 (' jobs')
+            208 BUILD_STRING             3
+            210 PRECALL                  1
+            214 CALL                     1
+            224 POP_TOP
+
+218         226 LOAD_GLOBAL              1 (NULL + print)
+            238 LOAD_CONST               7 ('--------------------------------------------------')
+            240 PRECALL                  1
+            244 CALL                     1
+            254 POP_TOP
+            256 LOAD_CONST               8 (None)
+            258 RETURN_VALUE
+
+213     >>  260 LOAD_CONST               8 (None)
+            262 RETURN_VALUE
+
+Disassembly of <code object get_makespan at 0x000002BF9A0FCF50, file "D:\just\project ai\job_scheduling_env.py", line 220>:
+220           0 RESUME                   0
+
+222           2 LOAD_GLOBAL              1 (NULL + len)
+             14 LOAD_FAST                0 (self)
+             16 LOAD_ATTR                1 (job_queue)
+             26 PRECALL                  1
+             30 CALL                     1
+             40 LOAD_CONST               1 (0)
+             42 COMPARE_OP               2 (==)
+             48 POP_JUMP_FORWARD_IF_FALSE    37 (to 124)
+             50 LOAD_GLOBAL              5 (NULL + all)
+             62 LOAD_CONST               2 (<code object <genexpr> at 0x000002BF9A2F2250, file "D:\just\project ai\job_scheduling_env.py", line 222>)
+             64 MAKE_FUNCTION            0
+             66 LOAD_FAST                0 (self)
+             68 LOAD_ATTR                3 (machines)
+             78 GET_ITER
+             80 PRECALL                  0
+             84 CALL                     0
+             94 PRECALL                  1
+             98 CALL                     1
+            108 POP_JUMP_FORWARD_IF_FALSE     7 (to 124)
+
+223         110 LOAD_FAST                0 (self)
+            112 LOAD_ATTR                4 (current_time)
+            122 RETURN_VALUE
+
+224     >>  124 LOAD_GLOBAL             11 (NULL + float)
+            136 LOAD_CONST               3 ('inf')
+            138 PRECALL                  1
+            142 CALL                     1
+            152 RETURN_VALUE
+
+Disassembly of <code object <genexpr> at 0x000002BF9A2F2250, file "D:\just\project ai\job_scheduling_env.py", line 222>:
+222           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                 8 (to 26)
+             10 STORE_FAST               1 (m)
+             12 LOAD_FAST                1 (m)
+             14 LOAD_CONST               0 (None)
+             16 IS_OP                    0
+             18 YIELD_VALUE
+             20 RESUME                   1
+             22 POP_TOP
+             24 JUMP_BACKWARD            9 (to 8)
+        >>   26 LOAD_CONST               0 (None)
+             28 RETURN_VALUE
